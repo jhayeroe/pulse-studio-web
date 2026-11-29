@@ -1,4 +1,5 @@
 name: Publish Pulse Studio
+# Pages source activated; deploy frontend.
 on:
   push:
     branches: [main]
